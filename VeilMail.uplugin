@@ -1,0 +1,30 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "VeilMail",
+  "Description": "Official Veil Mail SDK for Unreal Engine. Send transactional emails with automatic PII protection.",
+  "Category": "Networking",
+  "CreatedBy": "Resonia Health",
+  "CreatedByURL": "https://veilmail.xyz",
+  "DocsURL": "https://veilmail.xyz/docs/sdk-unreal",
+  "MarketplaceURL": "",
+  "CanContainContent": false,
+  "IsBetaVersion": false,
+  "IsExperimentalVersion": false,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "VeilMail",
+      "Type": "Runtime",
+      "LoadingPhase": "Default",
+      "PlatformAllowList": ["Win64", "Mac", "Linux"]
+    },
+    {
+      "Name": "VeilMailEditor",
+      "Type": "Editor",
+      "LoadingPhase": "Default",
+      "PlatformAllowList": ["Win64", "Mac", "Linux"]
+    }
+  ]
+}
