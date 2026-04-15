@@ -1,6 +1,12 @@
 # VeilMail Unreal Engine SDK
 
-Official Veil Mail plugin for Unreal Engine. Send transactional emails with automatic PII protection directly from your Unreal Engine project.
+Official Veil Mail plugin for Unreal Engine. Send transactional and marketing emails with automatic PII protection directly from your Unreal Engine project — from both C++ and Blueprints.
+
+> **Veil Mail is the only email API with a first-class Unreal Engine plugin.** Resend, SendGrid, Mailgun, and Postmark offer no official Unreal support — integrating them means hand-rolling HTTP calls in C++ and exposing them to Blueprint yourself. This plugin gives you a fully `BlueprintCallable` interface with typed responses, a built-in test email window in the editor, and project settings integration for API key management.
+>
+> **Common use cases in games:** email verification, password reset, receipts and invoices, player re-engagement, live-ops announcements, tournament and clan notifications, and transactional flows from dedicated servers or standalone builds.
+>
+> **Other Veil Mail SDKs:** [Unity](https://github.com/Resonia-Health/veilmail-unity) · [TouchDesigner](https://github.com/Resonia-Health/veilmail-touchdesigner) · [Node.js](https://github.com/Resonia-Health/veilmail-node) · [Python](https://github.com/Resonia-Health/veilmail-python) · [Go](https://github.com/Resonia-Health/veilmail-go) · [11 more](https://veilmail.xyz/docs)
 
 ## Overview
 
